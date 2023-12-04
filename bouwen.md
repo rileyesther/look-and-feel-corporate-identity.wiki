@@ -7,15 +7,41 @@ In de bouwfase wordt daadwerkelijk gewerkt aan de codering. Ik heb het grafisch 
 Tijdens deze sprint heb ik me gericht op het implementeren van de collaboratieve functie voor het delen van bewaarde huizen. Dit omvat de mogelijkheid voor gebruikers om lijsten van huizen te maken en te delen met anderen, waarbij ze samen (asynchroon) huizen kunnen selecteren die in de smaak vallen. Het centrale element was het creëren van een interface die logisch en vriendelijk is. Hiermee kunnen gebruikers moeiteloos hun eigen lijsten van huizen maken en deze delen met anderen.
 
 ![](https://i.imgur.com/0xkATRF.png)
-
-
 ![](https://i.imgur.com/Hs6cJEh.png)
 
-
+```java.script
+function addFolder() {
+    var folderName = prompt("Enter folder name:");
+    if (folderName) {
+        var foldersContainer = document.getElementById('folders');
+        var newFolder = document.createElement('div');
+        newFolder.className = 'folder';
+        newFolder.textContent = folderName;
+        foldersContainer.appendChild(newFolder);
+    }
+}
+```
+Dit is de code die ik heb geschreven om de ''voeg toe'' knop te maken , ik heb hier gebruik gemaakt van java.script wat een hele uitdaging was. Hoewel de opmaak van de knop nog niet helemaal binnen de huisstijl past werkt de functionaliteit van de knop wel goed en daar ben ik heel trots op. 
 
 ![](https://i.imgur.com/jjqzLdh.png)
+```java.script
+function shareFolders() {
+    var folders = document.querySelectorAll('.folder');
+    var folderNames = [];
+    
+    folders.forEach(function(folder) {
+        folderNames.push(folder.textContent);
+    });
 
-
+    var email = prompt("Enter email address to share folders:");
+    
+    
+    
+    console.log("Email sent to: " + email);
+    console.log("Folders: " + folderNames.join(', '));
+}
+```
+Dit is de code voor de ''delen'' knop. Omdat ik geen backend heb met api voor de emails is de functionaliteit van de knop nog best beperkt dus is deze knop nog eigenlijk een voorbeeld van hoe het uiteindelijke resultaat er uit gaat zien.
 
 ## Conventies
 
