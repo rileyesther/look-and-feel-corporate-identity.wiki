@@ -1,11 +1,10 @@
 ## Sprint 4 - Look and feel corporate identity
 
-Welkom bij de wiki die gemaakt is om de verschillende opdrachten uit sprint 4 te beschrijven. Sammy, Nadira, Riley, Sascha en Jasper werken in meerdere sprints samen aan een opdracht dat is afgegeven door een echte opdrachtgever, namelijk Funda. Funda is een platform dat gebruikers in staat stelt om huizen, panden en parkeerplekken te vinden voor koop, huur, verkoop of verhuur. Hoewel er dagelijks talloze enthousiaste frontenders werken aan de website van Funda, konden ze goed onze hulp gebruiken. Wij kregen namelijk een vraagstuk opgelegd waarbij er aan ons team gevraagd werd om een oplossing te zoeken voor een meer collaboratief design bij het opslaan van de 'bewaarde huizen'-pagina.
+Welkom bij de wiki die is opgezet om de diverse opdrachten van sprint 4 te documenteren. Funda is een platform dat gebruikers de mogelijkheid biedt om woningen, panden en parkeerplaatsen te vinden voor aankoop, verhuur, verkoop of huur. Ondanks de dagelijkse inzet van talloze enthousiaste front-end ontwikkelaars voor de Funda-website, hebben ze mij hulp ingeroepen voor een specifiek vraagstuk. Mij is gevraagd om een oplossing te vinden voor een meer samenwerkend ontwerp op de pagina waar de 'bewaarde huizen' worden opgeslagen.
 
-De opdracht die Funda aan ons team heeft gegeven is om hun bewaarde huizen-pagina aan te passen. Deze pagina biedt de gebruikers de mogelijkheid om huizen op te slaan die hun interesse wekken.
+De opdracht van Funda aan mij is om aanpassingen te doen aan hun pagina voor bewaarde huizen. Op deze pagina hebben gebruikers de mogelijkheid om woningen op te slaan die hun interesse hebben gewekt.
 
-Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. Het doel is dus om een meer collaboratief ontwerp te creëren, waarbij gebruikers asynchroon bewaarde huizen kunnen delen met anderen. Dit nieuwe ontwerp zal het delen en samenwerken tussen gebruikers verbeteren.
-
+Specifiek is mij gevraagd om deze pagina te ontwerpen en bouwen. Het doel is om een meer collaboratief ontwerp te creëren, waarbij gebruikers op asynchrone wijze bewaarde huizen kunnen delen met anderen. Dit vernieuwde ontwerp zal de mogelijkheden voor delen en samenwerken tussen gebruikers aanzienlijk verbeteren.
 
 ***
 
@@ -17,8 +16,4 @@ Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. 
  - De website op Github staat en een live url heeft
 
 ### Navigeer door deze wiki heen. 
-* [📖Analyseren](https://github.com/SamaraFellaDina/look-and-feel-corporate-identity/wiki/1.-%F0%9F%93%96Analyseren)
-* [✏️Ontwerpen](https://github.com/SamaraFellaDina/look-and-feel-corporate-identity/wiki/2.-%E2%9C%8F%EF%B8%8FOntwerpen)
-* [👷‍♂️Bouwen](https://github.com/SamaraFellaDina/look-and-feel-corporate-identity/wiki/3.-%F0%9F%91%B7%E2%80%8D%E2%99%82%EF%B8%8FBouwen)
-* [🎯integreren](https://github.com/SamaraFellaDina/look-and-feel-corporate-identity/wiki/4.%F0%9F%8E%AFIntegreren)
-* [🧪Testen](https://github.com/SamaraFellaDina/look-and-feel-corporate-identity/wiki/5.%F0%9F%A7%AATesten)
+
