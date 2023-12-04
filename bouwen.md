@@ -1,4 +1,4 @@
-# Implementatiefase
+# bouw fase
 
 In de bouwfase wordt daadwerkelijk gewerkt aan de codering. Front-end ontwikkelaars vertalen het grafisch ontwerp en de wireframes naar code (HTML, CSS, JavaScript). Dit is wat gebruikers zullen zien en ervaren bij het bezoeken van de website of app. Wij hebben speciale aandacht besteed aan toegankelijkheid in de code, gebaseerd op kleurcontrasttests die we op onze vorige site hebben uitgevoerd. Uit deze tests kwam naar voren dat oranje wellicht geen optimale kleur is vanwege het contrast. We hebben ervoor gekozen deze kleur te vervangen door een andere, maar wel binnen het Funda-kleurenpalet te blijven. Daarom hebben we een donkerbruine kleur geïmplementeerd in de header.
 
