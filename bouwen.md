@@ -1,10 +1,14 @@
 # bouw fase
 
-In de bouwfase wordt daadwerkelijk gewerkt aan de codering. Front-end ontwikkelaars vertalen het grafisch ontwerp en de wireframes naar code (HTML, CSS, JavaScript). Dit is wat gebruikers zullen zien en ervaren bij het bezoeken van de website of app. Wij hebben speciale aandacht besteed aan toegankelijkheid in de code, gebaseerd op kleurcontrasttests die we op onze vorige site hebben uitgevoerd. Uit deze tests kwam naar voren dat oranje wellicht geen optimale kleur is vanwege het contrast. We hebben ervoor gekozen deze kleur te vervangen door een andere, maar wel binnen het Funda-kleurenpalet te blijven. Daarom hebben we een donkerbruine kleur geïmplementeerd in de header.
+In de bouwfase wordt daadwerkelijk gewerkt aan de codering. Front-end ontwikkelaars vertalen het grafisch ontwerp en de wireframes naar code (HTML, CSS, JavaScript). Dit is wat gebruikers zullen zien en ervaren bij het bezoeken van de website of app. Ik heb speciale aandacht besteed aan de interactiviteit in de code, gebaseerd op het delen en toevoegen van mappen . 
 
-## Wat hebben we gebouwd?
+## Wat heb ik gebouwd?
 
-Tijdens deze sprint hebben we ons gericht op het implementeren van de collaboratieve functie voor het delen van bewaarde huizen. Dit omvat de mogelijkheid voor gebruikers om lijsten van huizen te maken en te delen met anderen, waarbij ze samen (asynchroon) huizen kunnen selecteren die in de smaak vallen. Het centrale element was het creëren van een interface die logisch en vriendelijk is. Hiermee kunnen gebruikers moeiteloos hun eigen lijsten van huizen maken en deze delen met anderen.
+Tijdens deze sprint heb ik me gericht op het implementeren van de collaboratieve functie voor het delen van bewaarde huizen. Dit omvat de mogelijkheid voor gebruikers om lijsten van huizen te maken en te delen met anderen, waarbij ze samen (asynchroon) huizen kunnen selecteren die in de smaak vallen. Het centrale element was het creëren van een interface die logisch en vriendelijk is. Hiermee kunnen gebruikers moeiteloos hun eigen lijsten van huizen maken en deze delen met anderen.
+
+![https://imgur.com/0xkATRF]()
+
+
 
 ## Conventies
 
