@@ -14,11 +14,11 @@ Tijdens deze sprint heb ik me gericht op het implementeren van de collaboratieve
 
 ## Conventies
 
-Conventies zijn cruciaal om een helder beeld te hebben van de verwachtingen en methoden binnen het project. Hierdoor wordt tijd bespaard die anders zou worden besteed aan het aanpassen van elkaars code of teksten. We hebben zowel codeconventies als conventies voor taalgebruik in de wiki toegepast, om consistentie te waarborgen.
+Conventies zijn cruciaal om een helder beeld te hebben van de verwachtingen en methoden binnen het project. Hierdoor wordt tijd bespaard die anders zou worden besteed aan het aanpassen van elkaars code of teksten. Ik heb zowel codeconventies als conventies voor taalgebruik in de wiki toegepast, om consistentie te waarborgen.
 
 ### Codeconventies
 
-Tijdens deze sprint hebben we bestaande codeconventies gebruikt en deze aangevuld met enkele nieuwe regels.
+Tijdens deze sprint heb ik bestaande codeconventies gebruikt en deze aangevuld met enkele nieuwe regels.
 
 1. Elementen moeten correct worden afgesloten. Het vermijden van onnodige spaties is essentieel voor leesbare code.
 
@@ -40,21 +40,26 @@ Tijdens deze sprint hebben we bestaande codeconventies gebruikt en deze aangevul
 
     **Correct:**
     ```css
-    #selector-1 {
-        background: #fff;
-        display: block;
-        margin: 0;
-        margin-left: 20px;
-    }
+    body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100vh;
+    margin: 0;
+}
     ```
 
     **Onjuist:**
     ```css
-    #selector-1 {
-        background:#FFFFFF;
-        display: BLOCK;
-        margin-left: 20PX;
-        margin: 0;
+    body {
+    display: Flex;
+    flex-direction: Column;
+    align-items: Center;
+    justify-content: Flex-start;
+    height: 100vh;
+    margin: 0;
+}
     ```
 
 5. Geef logische namen aan alle id's en classes.
