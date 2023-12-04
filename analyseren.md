@@ -75,8 +75,8 @@ Op 12 oktober 2023 hebben we onze sprint review gehouden bij het hoofdkantoor va
     * Denk bijvoorbeeld aan een link die gemakkelijk mensen toelaat. Denk bijvoorbeeld aan applicaties als google en onedrive, waar je gemakkelijk een link kan aanmaken om andere gebruikers uit te nodigen
     * Ook kan er gekeken worden naar Qr-codes, uitnodigings mail, etc.
 
-## Hoe gaan wij de user stories aanpakken?
-Wij hebben vooral de focus gelegd op het integreren van pagina waarin het mogelijk is om samen lijsten aan te maken. Zo hoef je dus bepaalde huizen niet meer naar elkaar door te sturen, maar ze staan in een gezamenlijk 'mapje'. We willen dus eigenlijk een soort gelijk idee als Pinterest, waar alles gemakkelijk wordt opgeslagen in borden. Wij willen een soort gelijk idee creeeren waarbij je dus lijsten heb die je met andere gebruikers kan delen. Echter krijg je hier ook de optie om de woningen een (algemene) rating te geven. 
+## Hoe ga ik de user stories aanpakken?
+Ik heb vooral de focus gelegd op het integreren van de pagina waarin het mogelijk is om lijsten aan te maken en te delen. Zo hoef je dus bepaalde huizen niet meer naar elkaar door te sturen, maar ze staan in een gezamenlijk 'mapje'. Ik wil dus eigenlijk een soort gelijk idee als Pinterest, waar alles gemakkelijk wordt opgeslagen in borden. Ik wil een soort gelijk idee creeeren waarbij je lijsten heb die je met andere gebruikers kan delen. Echter krijg je hier ook de optie om de woningen een (algemene) rating te geven. 
 
 # Feedback van de vorige sprint
 
