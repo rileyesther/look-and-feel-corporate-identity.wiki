@@ -1,4 +1,4 @@
-# Conceptualisatiefase
+# Ontwerp fase
 
 In deze fase gaan we nieuwe concepten en schetsen onderzoeken. We zullen ook een ontwerp creëren dat niet alleen visueel aantrekkelijk is, maar ook voldoet aan strenge toegankelijkheidsnormen. Deze toegankelijkheid zal in een latere fase uitgebreid worden getest.
 
