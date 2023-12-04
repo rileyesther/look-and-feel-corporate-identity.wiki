@@ -2,10 +2,10 @@
 
 # Benadering van Leertaak
 
-Wat zijn de specifieke vereisten die Funda heeft? Wat wordt er van ons verwacht? Laten we uitvoerig informatie verzamelen over de doelen en verwachtingen.
+Wat zijn de specifieke vereisten die Funda heeft? Wat wordt er van mij verwacht? Ik ga uitvoerig informatie verzamelen over de doelen en verwachtingen.
 
-# Onze Gebruikersverhalen
-Als gebruiker wil je cruciale elementen op een pagina zien die de functionaliteit van de pagina benadrukken. In deze sprint blijven we werken met dezelfde gebruikersverhalen als in de vorige sprints, en we willen deze naadloos integreren in de vernieuwde website.
+# De Gebruikersverhalen
+Als gebruiker wil je cruciale elementen op een pagina zien die de functionaliteit van de pagina benadrukken. In deze sprint blijf ik werken met dezelfde gebruikersverhalen als in de vorige sprints, en wil ik deze naadloos integreren in de vernieuwde website.
 
 - Je wilt als gebruiker moeiteloos al je bewaarde huizen terugvinden en een overzicht krijgen van de huizen die jou het meest aanspreken.
 - Je wilt alle essentiële details over een huis duidelijk kunnen zien, zoals specificaties over de oppervlakte, het aantal kamers, de prijs, en meer.
@@ -34,8 +34,8 @@ Als gebruiker wil je cruciale elementen op een pagina zien die de functionalitei
     * Mogelijk kun je denken aan een link die gebruikers gemakkelijk toegang geeft. Vergelijkbaar met applicaties zoals Google en OneDrive, waar je eenvoudig een link kunt genereren om andere gebruikers uit te nodigen.
     * Ook zou je kunnen overwegen QR-codes, uitnodigingsmails, enzovoort.
 
-## Hoe gaan we deze gebruikersverhalen aanpakken?
-We hebben vooral gefocust op het integreren van een pagina waarop het mogelijk is om gezamenlijk lijsten te maken. Hierdoor hoef je bepaalde huizen niet meer naar elkaar te sturen; ze worden opgeslagen in een gedeeld "mapje". We willen dus eigenlijk een soortgelijk idee als Pinterest, waar alles gemakkelijk wordt opgeslagen in borden. Ons doel is om een vergelijkbaar concept te creëren, waarbij je lijsten hebt die je kunt delen met andere gebruikers. Bovendien krijg je de mogelijkheid om de woningen een (algemene) beoordeling te geven.
+## Hoe ga ik deze gebruikersverhalen aanpakken?
+Ik heb me vooral gefocust op het integreren van een pagina waarop het mogelijk is om gezamenlijk lijsten te maken. Hierdoor hoef je bepaalde huizen niet meer naar elkaar te sturen; ze worden opgeslagen in een gedeeld "mapje". Ik wil dus eigenlijk een soortgelijk idee als Pinterest, waar alles gemakkelijk wordt opgeslagen in borden. Mijn doel is om een vergelijkbaar concept te creëren, waarbij je lijsten hebt die je kunt delen met andere gebruikers. Bovendien krijg je de mogelijkheid om de woningen een (algemene) beoordeling te geven.
 
 # Terugkoppeling van de vorige sprint
 
