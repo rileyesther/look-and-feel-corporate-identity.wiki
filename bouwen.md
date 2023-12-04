@@ -68,5 +68,4 @@ Tijdens deze sprint heb ik bestaande codeconventies gebruikt en deze aangevuld m
 
 - Gebruik hoofdletters aan het begin van zinnen en voor titels. Dit geldt ook voor organisaties zoals 'Funda'.
 - Let op goede interpunctie voor leesbaarheid.
-- Vermeng hoofd- en bijzinnen niet onnodig. Voeg indien nodig een voegwoord toe.
 - Gebruik voor grote koppen twee hekjes (##), voor subkoppen drie hekjes en voor minder belangrijke koppen vier hekjes.
