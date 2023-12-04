@@ -13,9 +13,9 @@ Lars, onze opdrachtgever van Funda, deelde enkele positieve feedbackpunten. Hij 
 **Algemene Feedback**: Lars waardeerde het integreren van feedback uit eerdere sprints in de site. Hij prees onze creatieve interpretatie en differentiatie van de Funda-site. Een kritiekpunt betrof een logo dat niet overeenkwam met de huisstijlkleuren, en Lars zou dit onderzoeken. We kregen ook de kans om een kritisch punt aan te kaarten, namelijk waarom we begonnen met het schrijven van volledig nieuwe code. Ons antwoord benadrukte het belang van continu leren en updaten van code op basis van nieuwe inzichten.
 
 #### Feedback van Medestudenten
-Een medestudent stelde de vraag: 'Is er een specifiek stuk code waar je trots op bent?' Deze vraag zet aan tot positieve reflectie op eigen code, waardoor je gemotiveerd raakt om verder te verbeteren. Hieronder volgt per persoon wat als sterk werd beschouwd in hun geschreven code.
+Een medestudent stelde de vraag: 'Is er een specifiek stuk code waar je trots op bent?' Deze vraag zet aan tot positieve reflectie op eigen code, waardoor ik gemotiveerd raakte om me verder te verbeteren. Hieronder volgt waar ik van mezelf vond dat dit wat extra aandacht mocht hebben.
 
-### Riley
+
 Ik heb mijn eigen versie van de client website gemaakt , waarbij ik mijn eigen beeld even tot leven kon brengen. Hiervoor heb ik mezelf ook een uitdaging gegeven namelijk met javascript beginnen te werken. Hoewel ik nu al merk dat ik nog veel te leren heb ben ik wel trots op wat ik heb kunnen maken met de kennis die ik heb. Ik heb namelijk mijn eigen ''voeg toe'' en ''deel'' knop kunnen maken, wat ook een grote vraag was van onze opdrachtgever. Hier laat ik de code zien van de "voeg toe" knop:
 
 ```java.script
