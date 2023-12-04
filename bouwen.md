@@ -1,12 +1,14 @@
 # bouw fase
 
-In de bouwfase wordt daadwerkelijk gewerkt aan de codering. Front-end ontwikkelaars vertalen het grafisch ontwerp en de wireframes naar code (HTML, CSS, JavaScript). Dit is wat gebruikers zullen zien en ervaren bij het bezoeken van de website of app. Ik heb speciale aandacht besteed aan de interactiviteit in de code, gebaseerd op het delen en toevoegen van mappen . 
+In de bouwfase wordt daadwerkelijk gewerkt aan de codering. Ik heb het grafisch ontwerp vertaald en de wireframes naar code (HTML, CSS, JavaScript). Dit is wat gebruikers zullen zien en ervaren bij het bezoeken van de website of app. Ik heb speciale aandacht besteed aan de interactiviteit in de code, gebaseerd op het delen en toevoegen van mappen . 
 
 ## Wat heb ik gebouwd?
 
 Tijdens deze sprint heb ik me gericht op het implementeren van de collaboratieve functie voor het delen van bewaarde huizen. Dit omvat de mogelijkheid voor gebruikers om lijsten van huizen te maken en te delen met anderen, waarbij ze samen (asynchroon) huizen kunnen selecteren die in de smaak vallen. Het centrale element was het creëren van een interface die logisch en vriendelijk is. Hiermee kunnen gebruikers moeiteloos hun eigen lijsten van huizen maken en deze delen met anderen.
 
 ![](https://i.imgur.com/0xkATRF.png)
+![](https://i.imgur.com/Hs6cJEh.png)
+![](https://i.imgur.com/jjqzLdh.png)
 
 
 
